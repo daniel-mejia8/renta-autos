@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Renta de Autos - Catálogo</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <div class="capa-superior">
+        <h1>RESTAURA CARS - RENTA DE AUTOMÓVILES</h1>
+    </div>
+
+    <div class="contenedor-inferior">
+        
+        <div class="capa-menu">
+            <h2>Menú del Sitio</h2>
+            <nav>
+                <a href="index.html">Página Principal</a>
+                <a href="autos.html" class="active">Autos</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+        </div>
+
+        <div class="capa-contenido">
+            <h2>Nuestro Catálogo de Autos</h2>
+            <p>Pasa el cursor (mouse) sobre cualquiera de nuestros vehículos para ver las tarifas y especificaciones técnicas de alquiler de forma instantánea.</p>
+            
+            <div class="galeria">
+                
+                <div class="tarjeta-auto" 
+                     onmouseover="document.getElementById('info1').style.display = 'flex'" 
+                     onmouseout="document.getElementById('info1').style.display = 'none'">
+                    <img src="TOYOTACOROLLA.png" alt="Toyota GR Corolla">
+                    <h3>Toyota GR Corolla</h3>
+                    <div id="info1" class="capa-info-oculta">
+                        <p><strong>Precio:</strong> $321.000 pesos/ Día</p>
+                        <p><strong>Categoría:</strong> Deportivo</p>
+                        <p><strong>Transmisión:</strong> Manual 6 Vel.</p>
+                        <p><strong>Potencia:</strong> Motor Turbo</p>
+                    </div>
+                </div>
+
+                <div class="tarjeta-auto" 
+                     onmouseover="document.getElementById('info2').style.display = 'flex'" 
+                     onmouseout="document.getElementById('info2').style.display = 'none'">
+                    <img src="COROLLA2026.png" alt="Toyota Corolla Sedán">
+                    <h3>Toyota Corolla Sedán</h3>
+                    <div id="info2" class="capa-info-oculta">
+                        <p><strong>Precio:</strong> $185.000 Pesos / Día</p>
+                        <p><strong>Categoría:</strong> Sedán Ejecutivo</p>
+                        <p><strong>Transmisión:</strong> Automática</p>
+                        <p><strong>Capacidad:</strong> 5 Pasajeros</p>
+                    </div>
+                </div>
+
+                <div class="tarjeta-auto" 
+                     onmouseover="document.getElementById('info3').style.display = 'flex'" 
+                     onmouseout="document.getElementById('info3').style.display = 'none'">
+                    <img src="PRADO-TX-GASOLINA.png" alt="Toyota Prado TX">
+                    <h3>Toyota Prado TX</h3>
+                    <div id="info3" class="capa-info-oculta">
+                        <p><strong>Precio:</strong> $390.000 pesos / Día</p>
+                        <p><strong>Categoría:</strong> SUV 4x4</p>
+                        <p><strong>Transmisión:</strong> Automática</p>
+                        <p><strong>Espacio:</strong> 7 Puestos</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
